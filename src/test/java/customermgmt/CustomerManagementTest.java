@@ -14,6 +14,7 @@ private OrderDetail detail1;
 private OrderDetail detail2;
 private Order order;
 private Customer customer;
+
 @BeforeEach
 public void setUp() {
 laptop = new Item("Laptop", 2.5, 1000.0, 0.18, 5);
@@ -25,6 +26,7 @@ order.addOrderDetail(detail1);
 order.addOrderDetail(detail2);
 customer = new Customer("Alice", "Chennai");
 }
+
 // TC1: calcSubTotal returns correct value
 @Test
 public void testOrderSubTotal() {
